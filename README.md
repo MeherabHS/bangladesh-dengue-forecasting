@@ -172,11 +172,11 @@ These design choices were made because standard random splits can produce inflat
 
 ## Manuscript Status
 
-This repository supports the manuscript:
+This repository supports the preprint:
 
-**_Do climate covariates improve national-scale dengue forecasting beyond autoregressive and seasonal structure? A 15-year time-series analysis from Bangladesh_**
+> Shafin, M. H. (2026). *Do climate covariates improve national-scale dengue forecasting beyond autoregressive and seasonal structure? A 15-year time-series analysis from Bangladesh.* Research Square [Preprint]. https://doi.org/10.21203/rs.3.rs-9022720/v1
 
-At the time of writing, the work is being prepared and refined as a research output. The repository is intended to support transparency and reproducibility of the analytical workflow.
+The code here reproduces the analysis reported in the preprint.
 
 ---
 
@@ -205,10 +205,12 @@ Potential extensions include:
 
 ## Citation
 
-If you use this repository or build upon the methodology, please cite the associated manuscript once publicly available.
+If you use this repository or build on the methodology, please cite the preprint:
 
 ```
-Hossain Shafin, M. Bangladesh dengue forecasting: climate covariates versus autoregressive structure at national monthly scale. Research repository and manuscript in preparation.
+Shafin, M. H. (2026). Do climate covariates improve national-scale dengue forecasting beyond
+autoregressive and seasonal structure? A 15-year time-series analysis from Bangladesh.
+Research Square [Preprint]. https://doi.org/10.21203/rs.3.rs-9022720/v1
 ```
 
 ---
